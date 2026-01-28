@@ -55,6 +55,9 @@ export default function AgreementPage() {
                 <br />
                 hereinafter referred to as the "Parties," who mutually agree to uphold the principles and commitments outlined herein as the foundation of their relationship.
               </p>
+              <p className="text-center italic mt-4">
+                From 28 jan 2026 onwards, they will be called as couples.
+              </p>
             </section>
             
             <Separator className="my-10" />
