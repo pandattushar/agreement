@@ -1,18 +1,6 @@
 import { Heart } from '@/components/icons';
-import { SignaturePad } from '@/components/signature-pad';
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
-
-function SignatureBlock({ name }: { name: string }) {
-  return (
-    <div className="flex flex-col items-center space-y-4">
-      <SignaturePad />
-      <p className="font-body mt-2 text-center text-muted-foreground font-semibold">{name}</p>
-    </div>
-  );
-}
 
 export default function AgreementPage() {
   const clauses = [
@@ -57,7 +45,15 @@ export default function AgreementPage() {
           <CardContent className="px-6 sm:px-12 py-8 font-body text-base leading-relaxed text-foreground/90">
             <section className="mb-12">
               <p className="text-center italic">
-                This Agreement is made and entered into by and between Tushar Parashar and Manya Gupta, hereinafter referred to as the "Parties," who mutually agree to uphold the principles and commitments outlined herein as the foundation of their relationship.
+                This Agreement is made and entered into by and between
+                <br />
+                <span className="font-bold text-xl tracking-wide">Tushar Parashar</span>
+                <br />
+                and
+                <br />
+                <span className="font-bold text-xl tracking-wide">Manya Gupta</span>
+                <br />
+                hereinafter referred to as the "Parties," who mutually agree to uphold the principles and commitments outlined herein as the foundation of their relationship.
               </p>
             </section>
             
@@ -77,22 +73,10 @@ export default function AgreementPage() {
             <section className="text-center my-12">
               <h2 className="font-headline text-2xl font-semibold mb-3 text-foreground/80">Declaration of Mutual Consent</h2>
               <p className="italic text-foreground/70">
-                By affixing their signatures below, the Parties acknowledge that they have read, understood, and voluntarily accepted the terms of this Relationship Agreement. They enter into this commitment with clear minds, open hearts, and a shared vision for a harmonious partnership.
+                The Parties acknowledge that they have read, understood, and voluntarily accepted the terms of this Relationship Agreement. They enter into this commitment with clear minds, open hearts, and a shared vision for a harmonious partnership.
               </p>
             </section>
           </CardContent>
-
-          <CardFooter className="flex-col sm:flex-row justify-around items-start gap-16 px-6 sm:px-12 py-16">
-            <SignatureBlock name="Tushar Parashar" />
-            <SignatureBlock name="Manya Gupta" />
-          </CardFooter>
-          
-          <div className="px-6 sm:px-12 pb-12 flex justify-center no-print">
-            <div className="w-full max-w-xs">
-              <Label htmlFor="agreement-date" className="font-body text-muted-foreground">Agreement Date</Label>
-              <Input type="date" id="agreement-date" className="mt-2 text-center" />
-            </div>
-          </div>
         </div>
       </Card>
     </main>
